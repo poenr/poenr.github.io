@@ -2,65 +2,11 @@
  "spider": "",
  "lives": [
   {
-   "name": "①vbskycn·IPv4(6h自动验证)",
-   "type": 0,
-   "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-   "playerType": 2,
-   "timeout": 15,
-   "ua": "okHttp/Mod-1.5.0.0"
-  },
-  {
-   "name": "②本地精选·实测81线路",
+   "name": "①自定义·实测可用(唯一源)",
    "type": 0,
    "url": "https://poenr.github.io/vbox/live_checked.m3u",
    "playerType": 2,
    "timeout": 10
-  },
-  {
-   "name": "③vbskycn·TXT备用",
-   "type": 0,
-   "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.txt",
-   "playerType": 2,
-   "timeout": 15,
-   "ua": "okHttp/Mod-1.5.0.0"
-  },
-  {
-   "name": "④bestK·每小时检测",
-   "type": 0,
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/bestK/iptv/main/iptv.m3u",
-   "playerType": 2,
-   "timeout": 15
-  },
-  {
-   "name": "⑤Guovin·Pages全量",
-   "type": 0,
-   "url": "https://guovin.github.io/iptv-api/result.m3u",
-   "playerType": 2,
-   "timeout": 15
-  },
-  {
-   "name": "虎牙一起看",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/huyayqk.m3u",
-   "playerType": 2,
-   "timeout": 10,
-   "ua": "okHttp/Mod-1.5.0.0"
-  },
-  {
-   "name": "斗鱼一起看",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
-   "playerType": 2,
-   "timeout": 10,
-   "ua": "okHttp/Mod-1.5.0.0"
-  },
-  {
-   "name": "YY轮播",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/yylunbo.m3u",
-   "playerType": 2,
-   "timeout": 10,
-   "ua": "okHttp/Mod-1.5.0.0"
   }
  ],
  "sites": [
